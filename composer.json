@@ -1,0 +1,30 @@
+{
+    "name": "uno-skills/sample",
+    "description": "Sample skill for Uno \u2014 demonstrates the native skill package architecture",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^12.0",
+        "prism-php/prism": "^0.99"
+    },
+    "autoload": {
+        "psr-4": {
+            "UnoSkills\\Sample\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "UnoSkills\\Sample\\SampleSkillServiceProvider"
+            ]
+        },
+        "uno-skill": {
+            "name": "sample",
+            "title": "Sample Skill",
+            "description": "A sample skill that stores and retrieves notes \u2014 demonstrates tools, storage, and system prompts",
+            "danger_level": "safe",
+            "version": "1.0.0"
+        }
+    }
+}
