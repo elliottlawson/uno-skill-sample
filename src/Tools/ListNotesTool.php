@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace UnoSkills\Sample\Tools;
 
-use Prism\Prism\Tool as PrismTool;
+use Prism\Prism\Facades\Tool as PrismTool;
 use UnoSkills\Sample\Models\Note;
 
 class ListNotesTool
